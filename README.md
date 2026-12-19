@@ -1,5 +1,5 @@
 # Repository Info
-Synthetic betting and navigation analyses for "Measuring Cognitive Security: Translating Theory to Empirical Investigation".
+Synthetic betting and navigation analyses for "*Measuring Cognitive Security: Translating Theory to Empirical Investigation*".
 
 Authors: Erin E. Richardson, Allison P. A. Hayman, Leanne M. Hirshfield, Aaron R. Allred
 
